@@ -275,7 +275,7 @@ footer{padding:24px max(5vw,16px) 40px;color:var(--mute);font-size:14px;border-t
 <div><h3>改變了什麼</h3><ul><li>大部分工作的完成天數從 18 縮短到 13</li><li>團隊自己找出下一個要改的地方：等驗收、等上線那一段</li></ul></div>
 </div>
 <p class="draft">為保護團隊，這裡不放任何工作內容，只放彙總數字。「大部分」指 85% 的工作。</p>
-<div class="midcta"><p>跟我說說，你的團隊最卡的是哪裡？</p><a class="btn" href="mailto:17chingm@gmail.com?subject=%E5%9C%98%E9%9A%8A%E6%B5%81%E7%A8%8B%E5%88%9D%E8%AB%87">約 30 分鐘免費初談</a></div>
+<div class="midcta"><p>跟我說說，你的團隊最卡的是哪裡？</p><a data-goatcounter-click="mail-case" class="btn" href="mailto:17chingm@gmail.com?subject=%E5%9C%98%E9%9A%8A%E6%B5%81%E7%A8%8B%E5%88%9D%E8%AB%87">約 30 分鐘免費初談</a></div>
 </div></section>
 
 <section class="band white" id="why"><div class="in two">
@@ -293,7 +293,7 @@ footer{padding:24px max(5vw,16px) 40px;color:var(--mute);font-size:14px;border-t
 <div class="fwd">
 <h3>想轉給主管或老闆？可以直接複製這段</h3>
 <p id="fwdtxt">我想找 Maureen 默零幫我們的團隊做一次流程診斷。她會用三次、每次約 40 分鐘的對談，找出工作卡在哪、時間花去哪裡，交付一張大家看得懂的工作全貌、一起說好的規則，以及往上報告時的問答準備。不需要換系統，也不需要開我們系統的帳號給她。第一次 30 分鐘初談免費。網站：https://maureen-ops.github.io/buildteam/</p>
-<button class="btn" id="cp" type="button">複製這段文字</button>
+<button class="btn" id="cp" type="button" data-goatcounter-click="copy-forward">複製這段文字</button>
 </div>
 </div>
 </div></section>
@@ -329,7 +329,7 @@ footer{padding:24px max(5vw,16px) 40px;color:var(--mute);font-size:14px;border-t
 <section class="band" id="talk"><div class="in cta">
 <h2>先聊 30 分鐘？</h2>
 <p>跟我說說，你的團隊最卡的是哪裡？聊完你再決定要不要繼續。不用先準備任何資料，人來就好～</p>
-<a class="btn" href="mailto:17chingm@gmail.com?subject=%E5%9C%98%E9%9A%8A%E6%B5%81%E7%A8%8B%E5%88%9D%E8%AB%87">寫信給 Maureen</a>
+<a data-goatcounter-click="mail-contact" class="btn" href="mailto:17chingm@gmail.com?subject=%E5%9C%98%E9%9A%8A%E6%B5%81%E7%A8%8B%E5%88%9D%E8%AB%87">寫信給 Maureen</a>
 <p class="mail">或直接寄到：17chingm@gmail.com</p>
 
 </div></section>
@@ -363,5 +363,7 @@ document.querySelectorAll('.mini').forEach(m=>{const k=+m.dataset.k;let o='';con
  m.innerHTML=o});
 }</script>
 <script>{const b=document.getElementById('cp');b.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(document.getElementById('fwdtxt').textContent);b.textContent='已複製'}catch(e){b.textContent='請手動選取文字複製'}})}</script>
+<!-- GoatCounter 流量與來源統計（免 cookie）。maureen-buildteam 要和 GoatCounter 裡的 site code 一樣 -->
+<script data-goatcounter="https://maureen-buildteam.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>
