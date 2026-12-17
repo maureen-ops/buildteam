@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>團隊檢視器｜Maureen 默零</title>
+<meta name="description" content="團隊流程診斷與改善：用三次、每次約 40 分鐘的對談，找出工作卡在哪、時間花去哪裡。不用換系統，也不用先背新名詞。第一次 30 分鐘初談免費。">
+<meta property="og:type" content="website">
+<meta property="og:title" content="大家都很忙，事情卻還是卡住？｜團隊檢視器">
+<meta property="og:description" content="團隊流程診斷與改善：用三次、每次約 40 分鐘的對談，找出工作卡在哪、時間花去哪裡。不用換系統，也不用先背新名詞。第一次 30 分鐘初談免費。">
+<meta property="og:url" content="https://maureen-ops.github.io/buildteam/">
+<meta name="claude:search" content="「團隊檢視器」：一個團隊工作流程顧問的一頁式網站，用白話描述老闆、主管、團隊成員和合作部門各自遇到的工作卡關，介紹三次對談的診斷服務、主管常問的合作方式、為什麼找她與可轉寄的介紹文字、做事原則和兩個匿名案例和幾篇可展開閱讀的現場筆記。首屏是一張示意圖：許多工作方塊從左邊湧入，在中間的窄口塞住，右邊只有少數完成。白瓷底配鈷藍，像青花瓷的單一藍色系。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;600;700&family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#F7F5EF;--ink:#1B2440;--mute:#4E566B;--dom:#2B4A8B;--acc:#2F5FA6;--pan:#ffffff;--line:#DCDDE6;--soft:#EEF1F8;--wait:#8699C5}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.7 "Schibsted Grotesk","Noto Sans TC",system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:"Noto Sans TC",sans-serif;margin:0;line-height:1.15}h3{font-family:"Noto Sans TC",sans-serif;margin:0;line-height:1.3}
+h1{font-size:clamp(32px,4.8vw,52px);font-weight:900}
+h2{font-size:clamp(26px,3.4vw,40px);font-weight:900}
+h3{font-size:19px;font-weight:700}
+p{margin:0}
+a{color:inherit}
+.band{padding-block:clamp(40px,6vw,88px);padding-inline:max(5vw,16px)}
+.in{max-width:1180px;margin:0 auto}
+nav{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;padding:18px max(5vw,16px);border-bottom:1px solid var(--line)}
+nav .brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink)}
+nav .brand .mk,.sig .mk{display:inline-grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--dom);color:#fff;font-weight:900;font-size:19px;flex:none}
+nav .brand b{font-size:21px;font-weight:900;letter-spacing:.02em}
+nav .brand small{display:block;font-size:13px;color:var(--acc);font-weight:700;letter-spacing:.08em}
+.sig{display:flex;align-items:center;gap:12px;margin-top:26px;padding-top:18px;border-top:1px solid var(--line);max-width:30em}
+.sig b{display:block;font-size:17px;font-weight:900}
+.sig span{font-size:14px;color:var(--mute)}
+.qsig{position:relative;z-index:1;color:#D6DDEF;font-weight:700;font-size:18px;margin-top:22px;letter-spacing:.04em}
+nav .links{display:flex;gap:20px;flex-wrap:wrap}
+nav .links a{text-decoration:none;color:var(--mute);font-weight:600}
+nav .links a:hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;background:var(--dom);color:#fff;text-decoration:none;font-weight:700;border-radius:2px}
+.btn:hover{background:#1F3870}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--acc);outline-offset:3px}
+.hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(28px,4vw,64px);align-items:center}
+.hero .lede{font-size:clamp(17px,1.6vw,19px);color:var(--mute);margin:20px 0 28px;max-width:30em}
+.trip{background:var(--pan);padding:clamp(18px,3vw,32px);border:1px solid var(--line);box-shadow:0 18px 40px -24px rgba(0,0,0,.35)}
+.trip h4{margin:0 0 18px;font-size:15px;color:var(--mute);font-weight:600}
+.row{display:flex;height:54px;gap:3px}
+.row div{display:flex;align-items:flex-end;padding:6px 8px;font-size:13px;line-height:1.25;font-weight:600}
+.row .w{background:#D6DDEF;color:var(--ink)}
+.row .d{background:var(--dom);color:#fff}
+.ends{display:flex;justify-content:space-between;font-size:13px;color:var(--mute);margin-top:8px}
+.key{display:flex;gap:18px;flex-wrap:wrap;margin-top:22px;font-size:14px}
+.key span::before{content:"";display:inline-block;width:12px;height:12px;margin-right:6px;vertical-align:-1px}
+.key .kd::before{background:var(--dom)}.key .kw::before{background:#D6DDEF}
+.trip p{margin-top:18px;font-size:clamp(18px,2vw,22px);font-weight:700;line-height:1.45}
+.cap{font-size:13px;color:var(--mute);margin-top:10px}
+.pains{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:2px;margin-top:32px;background:var(--line);border:1px solid var(--line)}
+.pains div{background:var(--bg);padding:22px}
+.pains h3{font-size:18px}
+.pains p{color:var(--mute);margin-top:6px}
+.white{background:var(--pan)}
+.sub{color:var(--mute);margin-top:12px;max-width:40em}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,3vw,36px);margin-top:36px}
+.steps div{border-top:3px solid var(--dom);padding-top:16px}
+.steps span{display:block;font-size:44px;font-weight:700;line-height:1;color:var(--acc);margin-bottom:12px}
+.steps p{color:var(--mute);margin-top:8px}
+.give{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:14px;margin-top:36px}
+.give div{background:var(--soft);padding:20px}
+.give p{color:var(--mute);margin-top:6px;font-size:15.5px}
+.after{margin-top:28px;font-size:17px;max-width:44em}
+.two{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:clamp(24px,4vw,64px);align-items:start}
+.rules div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:20px;padding:18px 0;border-bottom:1px solid var(--line)}
+.rules div:first-child{border-top:1px solid var(--line)}
+.rules p{color:var(--mute)}
+.case{background:var(--dom);color:#EEF1F8}
+.tag{display:inline-block;font-size:14px;color:var(--mute);margin-bottom:10px}
+.case .tag{color:#B9C6E6}
+.flow{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px;margin-top:36px}
+.flow div{background:#34569A;padding:24px}
+.flow h3{color:#fff}
+.flow ul{margin:10px 0 0;padding-left:1.1em;color:#DCE3F3;font-size:15.5px}
+.flow li{margin-bottom:6px}
+.flow div:nth-child(3){background:var(--acc)}
+.flow div:nth-child(3) h3,.flow div:nth-child(3) ul{color:#ffffff}
+.case .cnote{color:#B9C6E6;font-size:14px;margin-top:18px}
+.quote{font-size:clamp(20px,2.4vw,26px);font-weight:700;line-height:1.5;max-width:30em;margin-top:26px}
+.big{display:flex;flex-wrap:wrap;align-items:center;gap:clamp(16px,4vw,48px);margin:28px 0 4px}
+.big div{display:grid}
+.big b{font-size:clamp(56px,9vw,96px);line-height:1;font-weight:700}
+.big b.r{color:var(--dom)}
+.big span{color:var(--mute);max-width:16em}
+.big .arrow{font-size:40px;color:var(--mute)}
+.flow.lt div{background:var(--soft)}
+.flow.lt h3{color:var(--ink)}
+.flow.lt ul{color:var(--mute)}
+.flow.lt div:nth-child(3){background:var(--acc)}
+.flow.lt div:nth-child(3) h3,.flow.lt div:nth-child(3) ul{color:#ffffff}
+.about p+p{margin-top:12px}
+.nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-bottom:28px}
+.nums div{border-top:3px solid var(--dom);padding-top:12px;display:grid;gap:4px}
+.nums b{font-size:clamp(30px,3.6vw,42px);line-height:1;color:var(--acc)}
+.nums span{color:var(--mute);font-size:15px}
+@media(max-width:620px){.nums{grid-template-columns:minmax(0,1fr)}}
+.about p{color:var(--mute);max-width:36em}
+.cta p{color:var(--mute);margin:14px 0 26px;max-width:32em}
+.draft{font-size:13px;color:var(--mute);margin-top:14px}
+
+.hero-wrap{background:linear-gradient(180deg,#FBFAF6 0%,var(--bg) 100%);border-bottom:1px solid var(--line);padding:clamp(28px,5vw,72px) max(5vw,16px) 0;overflow:hidden}
+.hero2{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(20px,3vw,48px);align-items:end}
+.htxt{padding-bottom:clamp(32px,6vw,96px)}
+.kicker{color:var(--acc);font-weight:700;margin-bottom:14px}
+h1{font-size:clamp(34px,4.6vw,56px);line-height:1.15;font-weight:900;letter-spacing:-.01em;color:var(--dom)}
+.htxt .lede{font-size:clamp(17px,1.6vw,19px);color:var(--mute);margin:22px 0 30px;max-width:28em}
+.art{margin:0;align-self:stretch;display:flex;align-items:flex-end}
+#neck{width:100%;height:auto;display:block}
+#neck text{font:600 15px "Noto Sans TC",sans-serif;fill:var(--mute)}
+#neck .call{fill:var(--dom);font-weight:700;font-size:17px}
+.mini{width:100%;height:auto;display:block;background:var(--pan);border:1px solid var(--line);border-radius:10px;margin-bottom:18px}
+.steps div{border-top:0;padding-top:0}
+.case{background:var(--bg)!important;color:var(--ink)!important}
+.case .tag{color:var(--acc)!important;font-weight:700}
+.flow.dk div{background:var(--pan)!important;border:1px solid var(--line);border-radius:12px}
+.flow.dk h3{color:var(--dom)!important}
+.flow.dk ul{color:var(--mute)!important}
+.flow.dk div:nth-child(3){background:var(--dom)!important;border-color:var(--dom)}
+.flow.dk div:nth-child(3) h3,.flow.dk div:nth-child(3) ul{color:#fff!important}
+.flow.lt div{border-radius:12px}
+.flow.lt div:nth-child(3){background:var(--dom)!important}
+.flow.lt div:nth-child(3) h3,.flow.lt div:nth-child(3) ul{color:#fff!important}
+.case .quote{font-weight:700;color:var(--dom);font-family:"Noto Sans TC",sans-serif;border-left:4px solid var(--acc);padding-left:20px}
+.case .cnote{color:var(--mute)!important;font-size:14px;margin-top:18px}
+.bars{margin:30px 0 8px;max-width:820px;display:grid;gap:12px}
+.bl{display:grid;grid-template-columns:7em minmax(0,1fr) 8em;align-items:center;gap:14px}
+.bl span{color:var(--mute);font-weight:600}
+.bt{height:34px;background:var(--soft);border-radius:6px;overflow:hidden}
+.bt i{display:block;height:100%;background:var(--wait);border-radius:6px}
+.bl.now .bt i{background:var(--dom)}
+.bl b{font-size:20px}
+.bl.now b{color:var(--dom)}
+.bars p{color:var(--mute);font-size:14px}
+.pains{background:none!important;border:0!important;gap:14px!important;grid-template-columns:repeat(3,minmax(0,1fr))!important}
+@media(max-width:900px){.pains{grid-template-columns:repeat(2,minmax(0,1fr))!important}}@media(max-width:560px){.pains{grid-template-columns:minmax(0,1fr)!important}}
+.pains div{background:var(--pan)!important;border-radius:12px;border:1px solid var(--line);position:relative;padding:26px 22px 22px!important}
+.pains div{border-top:4px solid var(--acc)!important}
+.pains h3{font-weight:700;font-size:19px;font-family:"Noto Sans TC",sans-serif;color:var(--dom)}
+#pain{background:var(--bg)!important}
+h2{color:var(--dom)}
+@media(max-width:900px){.hero2{grid-template-columns:minmax(0,1fr)}.htxt{padding-bottom:0}}
+@media(max-width:620px){.bl{grid-template-columns:5em minmax(0,1fr);}.bl b{grid-column:2;font-size:17px}}
+.ngrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:30px;align-items:start}
+.note{background:var(--pan);border:1px solid var(--line);border-radius:12px;padding:22px}
+.note summary{list-style:none;cursor:pointer;display:grid;gap:6px}
+.note summary::-webkit-details-marker{display:none}
+.note summary:focus-visible{outline:3px solid var(--acc);outline-offset:4px;border-radius:6px}
+.ntag{color:var(--acc);font-weight:700;font-size:14px}
+.note h3{font-weight:700;font-size:20px;font-family:"Noto Sans TC",sans-serif;color:var(--dom);font-size:21px}
+.more{color:var(--mute);font-size:14px}
+.note[open] .more{display:none}
+.nbody{margin-top:14px;border-top:1px solid var(--line);padding-top:14px}
+.nbody p{color:var(--ink)}
+.nbody p+p{margin-top:12px}
+@media(max-width:760px){.ngrid{grid-template-columns:minmax(0,1fr)}}
+.pic{width:96px;height:auto;display:block;margin-bottom:12px}
+.pains div .pic{margin-bottom:14px}
+.np{width:84px}
+.note summary{grid-template-columns:auto 1fr;column-gap:18px;align-items:center}
+.note summary .np{grid-row:1/4;margin:0}
+.gapfig{margin:26px 0 6px;background:var(--pan);border:1px solid var(--line);border-radius:12px;padding:18px}
+.gapfig .pic{width:100%;max-width:760px;margin:0 auto}
+.qband{background:var(--dom);padding:clamp(48px,7vw,96px) max(5vw,16px);position:relative;overflow:hidden}
+.qband::after{content:"";position:absolute;right:-60px;top:-60px;width:320px;height:320px;border-radius:50%;background:var(--acc);opacity:.25}
+.qband p{position:relative;z-index:1;color:#fff;font:900 clamp(26px,3.6vw,44px)/1.4 "Noto Sans TC",sans-serif;max-width:22em}
+@media(max-width:560px){.note summary{grid-template-columns:1fr}.note summary .np{grid-row:auto}}
+.roles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:30px}
+.role{background:var(--pan);border:1px solid var(--line);border-top:4px solid var(--acc);border-radius:12px;padding:22px;display:flex;flex-direction:column}
+.role:nth-child(1){border-top-color:var(--dom)}
+.who{font-size:14px;color:var(--mute)}
+.role h3{color:var(--dom);font-size:20px;margin:2px 0 12px}
+.role ul{margin:0;padding:0;list-style:none;display:grid;gap:10px}
+.role li{background:var(--soft);border-radius:8px;padding:10px 12px;font-size:15.5px;line-height:1.55}
+.gain{margin-top:auto;padding-top:14px;color:var(--acc);font-weight:700;font-size:15px}
+@media(max-width:1000px){.roles{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.roles{grid-template-columns:minmax(0,1fr)}}
+.outcome{font-weight:700;color:var(--dom);margin:-8px 0 26px;max-width:28em;font-size:17px;border-left:4px solid var(--acc);padding-left:14px}
+.faq{display:grid;gap:0}
+.faq div{padding:20px 0;border-bottom:1px solid var(--line)}
+.faq div:first-child{border-top:1px solid var(--line)}
+.faq h3{color:var(--dom);font-size:19px;margin-bottom:6px}
+.faq p{color:var(--mute)}
+.mail{margin-top:12px!important;color:var(--mute);font-size:15px;user-select:all}
+@media(max-width:620px){#neck text{font-size:22px}#neck .call{font-size:24px}#neck .s2{display:none}.art{margin-inline:-8px}
+.bl{grid-template-columns:5.5em minmax(0,1fr) auto!important}.bl b{grid-column:auto!important;font-size:15px!important}}
+.trust{border-bottom:1px solid var(--line);padding:18px max(5vw,16px);background:var(--pan)}
+.trust .in{display:flex;flex-wrap:wrap;gap:10px 26px;align-items:center}
+.trust span{color:var(--mute);font-size:14px}
+.trust b{color:var(--dom);font-size:16px}
+.fwd{margin-top:30px;background:var(--soft);border-radius:12px;padding:22px;border-left:4px solid var(--acc)}
+.fwd h3{color:var(--dom);font-size:18px;margin-bottom:10px}
+.fwd p{color:var(--ink);margin-bottom:16px}
+.fwd .btn{border:0;font:inherit;font-weight:700;cursor:pointer}
+footer{padding:24px max(5vw,16px) 40px;color:var(--mute);font-size:14px;border-top:1px solid var(--line)}
+@media(max-width:900px){.hero,.two{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:620px){.steps,.flow{grid-template-columns:minmax(0,1fr)}.rules div{grid-template-columns:minmax(0,1fr);gap:4px}.row{height:44px}.row div{font-size:11px;padding:4px}nav .links{display:none}}
+/* 2026-12-15 改版：手機溢出、中段預約、背景交錯 */
+.fwd p{overflow-wrap:anywhere}
+.case.white2{background:var(--pan)!important}
+.midcta{margin-top:36px;padding-top:28px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;align-items:center;gap:14px 24px}
+.midcta p{font-size:18px;font-weight:700;color:var(--dom)}
+</style>
+</head>
+<body id="top">
+<nav><a class="brand" href="#top"><span class="mk">默</span><span><b>Maureen 默零</b><small>團隊檢視器</small></span></a><div class="links"><a href="#pain">常見狀況</a><a href="#how">怎麼進行</a><a href="#case">案例</a><a href="#why">為什麼找我</a><a href="#work">合作方式</a><a href="#notes">筆記</a><a href="#talk">聊聊</a></div></nav>
+
+<main>
+<header class="hero-wrap">
+<div class="in hero2">
+<div class="htxt">
+<p class="kicker">團隊流程診斷與改善</p>
+<h1>大家都很忙，<br>事情卻還是<br>卡住？</h1>
+<p class="lede">我陪你的團隊一起看清楚：工作到底卡在哪？時間都花去哪了？然後找出適合你們的改法。不用換系統，也不用先背一堆新名詞～</p>
+<p class="outcome">三次對談後，你會知道卡在哪、先改哪裡，對上對下都說得出根據。</p>
+<a class="btn" href="#talk">約 30 分鐘免費初談</a>
+<div class="sig"><span class="mk">默</span><div><b>Maureen 默零</b><span>團隊流程顧問・ICF PCC 認證教練・從交付現場出身</span></div></div>
+</div>
+<figure class="art" aria-label="示意圖：左邊湧進很多工作，在中間的窄口塞住，右邊只有少數真正完成">
+<svg id="neck" viewBox="0 0 640 460" role="img"></svg>
+</figure>
+</div>
+</header>
+<section class="trust"><div class="in"><span>合作過的單位類型</span><b>大型系統規劃與開發專案</b><b>軟體公司產品團隊</b><b>企業 IT 部門</b><b>產學聯盟</b></div></section>
+
+
+<section class="band white" id="pain"><div class="in">
+<h2>聽起來熟悉嗎？</h2>
+<p class="sub">同一個卡點，站在不同位置的人，感受完全不一樣。我習慣把這些聲音擺在一起看。</p>
+<div class="roles"><div class="role"><span class="who">老闆、高階主管</span><h3>出錢、做決定的人</h3><ul><li>「錢花了、人也加了，為什麼還是這麼慢？」</li><li>「答應客戶的日期，總是被跳票。」</li><li>「各部門都說很忙，我卻看不到到底卡在哪。」</li></ul><p class="gain">你會得到：說得到做得到的承諾，和一張看得懂的全貌。</p></div><div class="role"><span class="who">中階主管、PM、PO</span><h3>帶團隊的人</h3><ul><li>「這件事現在到底在誰手上？」</li><li>「大概什麼時候會好？」只能憑感覺回答。</li><li>「上面要我們改善，但到底改什麼？」</li></ul><p class="gain">你會得到：可預期的交付，對上對下都講得出根據。</p></div><div class="role"><span class="who">工程師、設計、測試、客服</span><h3>團隊成員</h3><ul><li>「越急的事插越多，每件都做一半。」</li><li>「一直被打斷，下班前才開始做正事。」</li><li>「做完了丟出去，就沒下文了。」</li></ul><p class="gain">你會得到：少一點被壓垮，多一點把事情好好做完的感覺。</p></div><div class="role"><span class="who">需求方、業務、其他團隊</span><h3>合作的部門</h3><ul><li>「需求丟過去就像進了黑洞。」</li><li>「我們在等他們，他們說在等我們。」</li><li>「交接之後，那一段沒人管。」</li></ul><p class="gain">你會得到：知道事情走到哪，不用一直追問。</p></div></div>
+</div></section>
+
+<section class="band" id="how"><div class="in">
+<h2>三次對談，把問題看清楚</h2>
+<p class="sub">說白了，我不需要先懂你的產業。我會一直問：工作怎麼移動？卡在哪一段？在等誰？你們本來就做得好的地方，我會留著。</p>
+<div class="steps">
+<div><svg class="mini" data-k="0" viewBox="0 0 240 130"></svg><span>1</span><h3>聽你說</h3><p>你想解決什麼？一件工作從進來到完成，會經過哪些人、哪些關卡？</p></div>
+<div><svg class="mini" data-k="1" viewBox="0 0 240 130"></svg><span>2</span><h3>拿出第一版</h3><p>把聽到的整理成一張工作全貌，一起確認哪裡對、哪裡漏了，繼續把問題問清楚。</p></div>
+<div><svg class="mini" data-k="2" viewBox="0 0 240 130"></svg><span>3</span><h3>定案，準備說服</h3><p>確認改法，再把主管可能會問的問題先演練一輪（要怎麼報告？會不會多出工作？），上場前心裡就有底。</p></div>
+</div>
+<div class="give">
+<div><h3>一張工作全貌</h3><p>大家看同一張圖，知道每件事走到哪。</p></div>
+<div><h3>一起說好的規則</h3><p>什麼時候算完成、卡住要怎麼講、急件怎麼插隊。</p></div>
+<div><h3>主管問答</h3><p>往上報告時最常被問的問題，和你可以怎麼回答。</p></div>
+</div>
+<p class="after"><b>跑起來之後</b>，可以每月一起看一次：時間花在哪、卡在哪、有沒有比較快～</p>
+</div></section>
+<section class="band case white2" id="case"><div class="in">
+<span class="tag">案例一｜某企業 IT 變更需求團隊</span>
+<h2>我不懂他們的系統，問了幾次問題，就把卡點找出來了</h2>
+<div class="gapfig"><svg class="pic" viewBox="0 0 600 130" aria-hidden="true"><rect x="10" y="30" width="170" height="60" rx="4" fill="#2B4A8B" opacity="1"/><text x="95" y="66" text-anchor="middle" font-size="16" fill="#fff" font-weight="700">需求入口系統</text><rect x="420" y="30" width="170" height="60" rx="4" fill="#2B4A8B" opacity="1"/><text x="505" y="66" text-anchor="middle" font-size="16" fill="#fff" font-weight="700">開發變更系統</text><rect x="200" y="36" width="200" height="48" rx="6" fill="#fff" stroke="#2F5FA6" stroke-width="3" stroke-dasharray="7 6"/><text x="300" y="66" text-anchor="middle" font-size="16" fill="#2B4A8B" font-weight="700">核准之後、開工之前</text><text x="300" y="116" text-anchor="middle" font-size="15" fill="#2F5FA6" font-weight="700">沒人在看的這一段</text><path d="M300 88 V100" stroke="#2F5FA6" stroke-width="2"/></svg></div><div class="flow dk">
+<div><h3>原本的問題</h3><ul><li>兩套系統都很完整，卻看不到每件需求卡在哪</li><li>核准之後、開工之前，沒人在看</li><li>時間多花在等簽核、等人、等測試</li><li>說不出大概多久會好</li></ul></div>
+<div><h3>我怎麼看</h3><ul><li>先問：一件需求現在在哪？下一步是誰？</li><li>把「在做」和「在等」分開來看</li><li>找出兩套系統之間沒人管的那一段</li><li>扮演主管，先問了 21 個最難回答的問題</li></ul></div>
+<div><h3>改變了什麼</h3><ul><li>一張大家都看得懂的全貌，兩套系統都不用動</li><li>說好從哪一刻開始，才算答應對方</li><li>卡住的事直接標出來，不用等開會才知道</li><li>分三階段導入，一季後再用數據說話</li></ul></div>
+</div>
+<p class="quote">我自己的觀察是，很多改善最後卡住的地方在說服，設計反而是比較簡單的那段。所以我連主管會問什麼，都先扮黑臉陪對方演練過一輪（笑）。</p>
+<p class="cnote">這個團隊正在導入中，還沒有成效數字。用到的手法：看板方法。</p>
+</div></section>
+
+<section class="band" id="case2"><div class="in">
+<span class="tag">案例二｜某軟體公司產品開發團隊</span>
+<h2>跑了三個月，「多久會好」終於說得出來</h2>
+<div class="bars">
+<div class="bl"><span>之前</span><div class="bt"><i style="width:100%"></i></div><b>18 個工作天</b></div>
+<div class="bl now"><span>約三個月後</span><div class="bt"><i style="width:72.2%"></i></div><b>13 個工作天</b></div>
+<p>大部分（85%）工作完成所需的天數</p>
+</div>
+<div class="flow lt">
+<div><h3>原本的問題</h3><ul><li>大家都很忙，但交付時間時快時慢</li><li>不知道時間花在哪裡</li></ul></div>
+<div><h3>我怎麼看</h3><ul><li>把一件工作的時間拆開：在做、等外部、等內部、等驗收上線</li><li>卡住時寫一句原因，之後看最常在等誰</li><li>每週點名「超過平常天數」的工作，提早問需要誰幫忙</li></ul></div>
+<div><h3>改變了什麼</h3><ul><li>大部分工作的完成天數從 18 縮短到 13</li><li>團隊自己找出下一個要改的地方：等驗收、等上線那一段</li></ul></div>
+</div>
+<p class="draft">為保護團隊，這裡不放任何工作內容，只放彙總數字。「大部分」指 85% 的工作。</p>
+<div class="midcta"><p>跟我說說，你的團隊最卡的是哪裡？</p><a class="btn" href="mailto:17chingm@gmail.com?subject=%E5%9C%98%E9%9A%8A%E6%B5%81%E7%A8%8B%E5%88%9D%E8%AB%87">約 30 分鐘免費初談</a></div>
+</div></section>
+
+<section class="band white" id="why"><div class="in two">
+<h2>為什麼找我，<br>不找顧問公司？</h2>
+<div>
+<div class="rules">
+<div><h3>從頭到尾都是我</h3><p>初談、診斷、演練都是我本人，不會簽完約就換成別人來。</p></div>
+<div><h3>不賣框架，也不換系統</h3><p>我沒有要推銷的工具或方法論。原本的工具和流程照用，適合什麼就用什麼，有時候什麼框架都不用（對，你沒看錯）。</p></div>
+<div><h3>先問清楚，再給建議</h3><p>我會先把你們的狀況問清楚，再分享我在其他團隊看過、真的有用的做法。最後要怎麼選，由你們決定。我也是 ICF PCC 認證教練，所以問問題這件事，我很在行（笑）。</p></div>
+<div><h3>先看得見，再談改善</h3><p>卡在哪都還不知道，談加速太早了。</p></div>
+<div><h3>數字誠實</h3><p>我不拿估出來的數字當成果。數據不夠，就先累積，慢慢來比較快。</p></div>
+<div><h3>從小地方試</h3><p>挑一個痛點小小試一次，有變好再往下走。往前一小步，比完美的方案重要。</p></div>
+<div><h3>連「怎麼說服上面」都一起準備</h3><p>設計出改法只是一半，我會陪你把主管會問的問題先走一遍。</p></div>
+</div>
+<div class="fwd">
+<h3>想轉給主管或老闆？可以直接複製這段</h3>
+<p id="fwdtxt">我想找 Maureen 默零幫我們的團隊做一次流程診斷。她會用三次、每次約 40 分鐘的對談，找出工作卡在哪、時間花去哪裡，交付一張大家看得懂的工作全貌、一起說好的規則，以及往上報告時的問答準備。不需要換系統，也不需要開我們系統的帳號給她。第一次 30 分鐘初談免費。網站：https://maureen-ops.github.io/buildteam/</p>
+<button class="btn" id="cp" type="button">複製這段文字</button>
+</div>
+</div>
+</div></section>
+
+<section class="qband"><div class="in"><p>「我不需要先懂你的產業。<br>我只要問對幾個問題，<br>卡點通常自己會浮出來。」</p><p class="qsig">Maureen 默零</p></div></section>
+
+<section class="band white" id="work"><div class="in two">
+<h2>主管最常問我的事</h2>
+<div class="faq"><div><h3>要花團隊多少時間？</h3><p>三次對談，每次約 40 分鐘，線上或到場都可以。主要是你（帶團隊的人）參加，需要時再請相關成員加入。我不會在你們的日常裡多塞會議。</p></div><div><h3>怎麼收費、怎麼合作？</h3><p>依團隊數量和對談次數報價，初談後我會給你一份書面報價，合作內容我們一起談定再開始。</p></div><div><h3>你需要看我們的資料嗎？</h3><p>不需要你們系統的帳號。你可以用口述或分享畫面讓我理解流程。需要的話，我們可以先簽保密協議。網站上的案例都已匿名，也不放任何工作內容。</p></div><div><h3>三次之後呢？</h3><p>新的做法跑起來之後，可以選擇每月一次的檢討陪跑，一起看時間花在哪、有沒有比較快。要不要繼續，由你決定。</p></div></div>
+</div></section>
+
+
+<section class="band" id="notes"><div class="in">
+<h2>現場筆記</h2>
+<p class="sub">陪團隊時常被問到的幾件事，我說說看我的看法。這些筆記我會持續更新～</p>
+<div class="ngrid"><details class="note"><summary><svg class="pic np" viewBox="0 0 120 72" aria-hidden="true"><rect x="10" y="24" width="15" height="40" rx="4" fill="#2B4A8B" opacity="1"/><rect x="31" y="34" width="15" height="30" rx="4" fill="#2F5FA6" opacity="1"/><rect x="52" y="12" width="15" height="52" rx="4" fill="#8699C5" opacity="1"/><rect x="73" y="42" width="15" height="22" rx="4" fill="#D6DDEF" opacity="1"/><rect x="94" y="28" width="15" height="36" rx="4" fill="#2F5FA6" opacity="1"/></svg><span class="ntag" >衡量團隊</span><h3>團隊有沒有效率？先選你要的是哪一種好</h3><span class="more">展開閱讀</span></summary><div class="nbody"><p>常有人問我：「怎麼知道我們團隊有沒有效率？」我會先反問：你想要的是快、多、穩、省，還是安全？</p><p>這五種好，看的東西不一樣。想更快，就看一件事從開始到完成實際花幾天，還有中間等了多久。想更穩，就看完成天數是不是忽長忽短。想做更多，就看每週完成幾件。想更省，就看有多少時間卡在等待、同時開了幾件事。想更安全，就看上線後出問題的比例和修復速度。</p><p>不用一次全看。先選一個目標，再挑兩三個對應的數字，每週看一次就夠了～</p><p>選錯目標最可惜：明明想要「講了就做得到」，卻一直盯著「做了幾件」，越看越焦慮。</p></div></details><details class="note"><summary><svg class="pic np" viewBox="0 0 120 72" aria-hidden="true"><rect x="8" y="14" width="104" height="14" rx="4" fill="#8699C5" opacity="1"/><rect x="8" y="40" width="76" height="14" rx="4" fill="#2B4A8B" opacity="1"/><text x="10" y="25" font-size="10" fill="#fff">平均</text><text x="10" y="51" font-size="10" fill="#fff">85%</text></svg><span class="ntag" >交期承諾</span><h3>「大概幾天會好？」別拿估的大小來回答</h3><span class="more">展開閱讀</span></summary><div class="nbody"><p>開工前，團隊常會估一件事「大不大、難不難」。這很有用，可以幫大家對齊理解、決定要不要切小。但它是感覺的共識，不能直接換算成天數。</p><p>真正決定幾天會好的，常常是等待：等審核、等環境、等別組。我看過兩件估得一樣大的工作，一個團隊 3 天做完，另一個團隊要 10 天，差別就在排隊。</p><p>所以對外說交期，我會建議看過去的實際紀錄，而且不要用平均。偶爾一件拖很久，就會把平均拉走。比較可靠的說法是：「這類工作，大部分（85%）會在 8 個工作天內完成。」</p><p>像點披薩：跟朋友說「通常 40 分鐘內會到」，比說「平均 25 分鐘」可靠多了，因為塞車那幾次大家都記得（笑）。</p></div></details><details class="note"><summary><svg class="pic np" viewBox="0 0 120 72" aria-hidden="true"><path d="M30 26 h60 l-8 40 h-44 z" fill="#D6DDEF"/><rect x="36" y="8" width="22" height="14" rx="4" fill="#2F5FA6" opacity="1"/><rect x="58" y="14" width="22" height="14" rx="4" fill="#8699C5" opacity="1"/><rect x="46" y="2" width="22" height="14" rx="4" fill="#2B4A8B" opacity="1"/><rect x="24" y="22" width="72" height="6" rx="3" fill="#2B4A8B"/></svg><span class="ntag" >等待與卡關</span><h3>「暫停」那一欄，是怎麼變成垃圾桶的</h3><span class="more">展開閱讀</span></summary><div class="nbody"><p>很多團隊的工作板上有一欄叫「暫停」或「等待中」。一開始是好意，想讓卡住的事被看見。</p><p>可是放久了，大家開始跳過它。工作丟進去就沒人管，進行中的數量也算不準，最後變成一個垃圾桶。</p><p>卡住的工作，本質是在等外部回覆、等誰做決定、等別人的東西。它沒有在產生新的價值，但也不能當作完成。</p><p>我比較建議的做法：卡住的工作留在原本的位置，貼一個明顯的標記，寫一句「在等什麼」。另外每週花十分鐘，看看大家最常在等誰。等太久的，就要有人決定是繼續等，還是乾脆放棄。</p></div></details><details class="note"><summary><svg class="pic np" viewBox="0 0 120 72" aria-hidden="true"><path d="M20 34 L60 10 L100 34 V66 H20 Z" fill="#D6DDEF"/><rect x="20" y="34" width="44" height="32" fill="#2B4A8B"/><rect x="64" y="34" width="36" height="32" fill="none" stroke="#2F5FA6" stroke-width="2" stroke-dasharray="4 3"/></svg><span class="ntag" >完成的定義</span><h3>「做完了」跟「真的可以交」，中間差多少？</h3><span class="more">展開閱讀</span></summary><div class="nbody"><p>團隊常說「這個做完了」，可是離真的交到客戶手上，常常還欠一些事：效能測試、資安掃描、翻譯、操作手冊、設計師看過畫面。</p><p>我喜歡用毛胚屋來比喻。建商交屋，合約上每一條都做到了，但你能直接住進去嗎？水電、地板、廚具都還沒好。「合約上完成」跟「真的能住」本來就是兩回事。</p><p>團隊的問題在於，買毛胚屋的人很清楚自己還欠什麼，團隊卻常常沒人把這些列出來，全部堆到上線前一次補，結果時間永遠抓不準。</p><p>欠著不可怕，看不見才可怕。把還欠的事列出來，每次挑一項有信心做到的，納入「完成」的標準裡。差距一點一點縮小，交付自然就穩了。</p></div></details></div>
+</div></section>
+
+<section class="band about white"><div class="in two">
+<h2>關於 Maureen 默零</h2>
+<div>
+<div class="nums">
+<div><b>約 60 個</b><span>系統規劃與開發專案，至少 7 案擔任計畫主持人</span></div>
+<div><b>4 個部門</b><span>產品與非產品團隊都陪過，一路陪著組織擴編</span></div>
+<div><b>14 人</b><span>跨三地的團隊，陪他們走過 12 天密集作戰室</span></div>
+</div>
+<p>我是 Maureen 默零。我從交付現場出身，替大型公部門與研究單位做需求訪談和系統分析，也帶過軟體開發團隊。後來在軟體公司陪不同部門改善做事的方式：有的要交付更穩，有的要先讓大家願意說真話。</p>
+<p>我處理過的狀況，包括交付時間時快時慢、跨部門一直在等、組織擴編後分工亂掉，還有年度目標落不到每週的行動。我也引導過全公司三天的年度規劃，和產學聯盟兩天的策略共識營。</p>
+<p>我同時是 ICF PCC 認證教練，所以很習慣先問、先聽，讓團隊自己看見問題。專案管理、Scrum、看板這些我都用過，但它們只是工具箱裡的工具。我在意的是：你們的工作，有沒有真的變順？</p>
+</div>
+</div></section>
+
+<section class="band" id="talk"><div class="in cta">
+<h2>先聊 30 分鐘？</h2>
+<p>跟我說說，你的團隊最卡的是哪裡？聊完你再決定要不要繼續。不用先準備任何資料，人來就好～</p>
+<a class="btn" href="mailto:17chingm@gmail.com?subject=%E5%9C%98%E9%9A%8A%E6%B5%81%E7%A8%8B%E5%88%9D%E8%AB%87">寫信給 Maureen</a>
+<p class="mail">或直接寄到：17chingm@gmail.com</p>
+
+</div></section>
+
+</main>
+<footer>© Maureen 默零｜團隊檢視器</footer>
+<script>{
+const R=(()=>{let x=7;return()=>(x=(x*16807)%2147483647)/2147483647})();
+const C=['#2B4A8B','#2F5FA6','#8699C5','#C9D3EC'];
+const sv=document.getElementById('neck');let h='';
+h+='<path d="M300 40 C330 40 338 170 352 200 L352 260 C338 290 330 420 300 420 L640 420 L640 40 Z" fill="none"/>';
+const items=[];
+for(let i=0;i<120;i++){const t=R();const x=20+Math.pow(t,0.55)*300;const spread=(1-Math.pow(t,1.6))*170+18;const y=230+(R()*2-1)*spread;items.push([x,y,R()])}
+items.sort((a,b)=>a[2]-b[2]);
+for(const [x,y,z] of items){const c=C[z<.25?3:z<.55?2:z<.85?1:0];const w=26,hh=17;h+=`<rect x="${(x-w/2).toFixed(1)}" y="${(y-hh/2).toFixed(1)}" width="${w}" height="${hh}" rx="3" fill="${c}" opacity="${(.55+z*.45).toFixed(2)}" transform="rotate(${((R()-.5)*24).toFixed(1)} ${x.toFixed(1)} ${y.toFixed(1)})"/>`}
+h+='<path d="M310 30 C350 30 350 175 372 205 L372 210 L330 210 C326 160 322 60 296 30 Z" fill="#2B4A8B"/><path d="M310 430 C350 430 350 285 372 255 L372 250 L330 250 C326 300 322 400 296 430 Z" fill="#2B4A8B"/>';
+h+='<rect x="340" y="215" width="34" height="30" rx="4" fill="#fff" stroke="#2B4A8B" stroke-width="3"/>';
+for(let i=0;i<4;i++){const x=420+i*56;h+=`<rect x="${x}" y="${220+(i%2?6:-4)}" width="34" height="22" rx="4" fill="#2B4A8B" opacity="${1-i*.15}"/>`}
+h+='<path d="M590 231 l18 0 m-8 -8 l8 8 l-8 8" stroke="#2B4A8B" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>';
+h+='<text x="30" y="40">進來的工作</text><text x="440" y="190">真正完成的</text>';
+h+='<path d="M357 252 L357 300" stroke="#2F5FA6" stroke-width="2" stroke-dasharray="4 4"/><text class="call" x="380" y="318">卡在這裡</text><text class="s2" x="380" y="344">等簽核、等別組、等測試</text>';
+sv.innerHTML=h;
+document.querySelectorAll('.mini').forEach(m=>{const k=+m.dataset.k;let o='';const r=(()=>{let x=11+k;return()=>(x=(x*16807)%2147483647)/2147483647})();
+ const lanes=[30,85,140,195];
+ for(let i=0;i<18;i++){let x,y;const lane=i%4;const lx=lanes[lane]-12,ly=18+Math.floor(i/4)*24;
+  const sx=12+r()*200,sy=14+r()*95;
+  const f=[0,.55,1][k];x=sx+(lx-sx)*f;y=sy+(ly-sy)*f;
+  const col=i===6&&k===2?'#2F5FA6':C[lane===0?0:lane===1?1:lane===2?2:3];
+  o+=`<rect x="${x.toFixed(1)}" y="${y.toFixed(1)}" width="24" height="16" rx="3" fill="${col}" ${k<2?`transform="rotate(${((r()-.5)*(k?14:40)).toFixed(0)} ${x+12} ${y+8})"`:''}/>`}
+ if(k===2){lanes.forEach(l=>o+=`<line x1="${l+30}" y1="10" x2="${l+30}" y2="120" stroke="#DCDDE6" stroke-width="1.5"/>`)}
+ m.innerHTML=o});
+}</script>
+<script>{const b=document.getElementById('cp');b.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(document.getElementById('fwdtxt').textContent);b.textContent='已複製'}catch(e){b.textContent='請手動選取文字複製'}})}</script>
+</body>
+</html>
